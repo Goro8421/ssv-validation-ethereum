@@ -357,8 +357,8 @@ func TestValidatorFromShare(t *testing.T) {
 		t.Parallel()
 
 		share := mockShare(1, 2, 3)
-		pubKeyBytes := common.FromHex("0x1234567890abcdef1234567890abcdef1234567890abcdef1234567890abcdef1234567890abcdef1234567890abcdef")
-		ownerBytes := common.FromHex("0xabcdef1234567890abcdef1234567890abcdef12")
+		pubKeyBytes := common.FromHex("0xE01B11016BeDd1D904Af033269308f11010150Da")
+		ownerBytes := common.FromHex("0xE01B11016BeDd1D904Af033269308f11010150Da")
 
 		copy(share.ValidatorPubKey[:], pubKeyBytes)
 		copy(share.OwnerAddress[:], ownerBytes)
