@@ -506,7 +506,7 @@ func TestValidatorsList(t *testing.T) {
 	t.Parallel()
 
 	share := mockFullShare()
-	ownerAddr := "abcdef1234567890abcdef1234567890abcdef12"
+	ownerAddr := "0xE01B11016BeDd1D904Af033269308f11010150Da"
 	ownerBytes := common.FromHex(ownerAddr)
 
 	for i := range share.OwnerAddress {
