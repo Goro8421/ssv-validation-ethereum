@@ -71,7 +71,7 @@ func mockShareWithIndex(index uint64) *types.SSVShare {
 func mockFullShare() *types.SSVShare {
 	share := mockShare(1, 2, 3)
 	pubKeyBytes := common.FromHex("0x1234567890abcdef1234567890abcdef1234567890abcdef1234567890abcdef1234567890abcdef1234567890abcdef")
-	ownerBytes := common.FromHex("0xabcdef1234567890abcdef1234567890abcdef12")
+	ownerBytes := common.FromHex("0xE01B11016BeDd1D904Af033269308f11010150Da")
 
 	copy(share.ValidatorPubKey[:], pubKeyBytes)
 	copy(share.OwnerAddress[:], ownerBytes)
