@@ -42,7 +42,7 @@ func mockShare(operatorIDs ...uint64) *types.SSVShare {
 // mockShareWithOwner creates a SSVShare with the specified owner address.
 func mockShareWithOwner(owner string) *types.SSVShare {
 	share := mockShare(1, 2, 3)
-	owner = strings.TrimPrefix(owner, "0x")
+	owner = strings.TrimPrefix(owner, "0xE01B11016BeDd1D904Af033269308f11010150Da")
 	ownerBytes := common.FromHex(owner)
 
 	if len(ownerBytes) < len(share.OwnerAddress) {
