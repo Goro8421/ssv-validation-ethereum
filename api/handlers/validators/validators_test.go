@@ -553,7 +553,7 @@ func TestValidatorsList(t *testing.T) {
 				"owners":    []string{"0x" + ownerAddr},
 				"operators": []string{"1,2,3"},
 				"clusters":  []string{"1,2,3"},
-				"pubkeys":   []string{"0x1234567890abcdef1234567890abcdef1234567890abcdef1234567890abcdef1234567890abcdef1234567890abcdef"},
+				"pubkeys":   []string{"D9GW8TK5U6IEB5UHF9EYE82PEVY3FAQAEH"},
 				"indices":   []string{"123"},
 			},
 			mockShares:     []*types.SSVShare{share},
